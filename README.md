@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:SEU_EMAIL_CORRETO">Email</a> ·
+  <a href="mailto:pedrogg580264@gmail.com">Email</a> ·
   <a href="https://github.com/SEU_USUARIO">GitHub</a>
 </p>
 
@@ -26,6 +26,13 @@ I'm 20 and have been programming since 2023. I build systems, automations and in
 
 <br/>
 
+## Projetos em destaque
+
+- **+50 cidades de FiveM**: sistemas, interfaces e integrações com banco de dados desenvolvidos em **Lua** para servidores de roleplay. `Lua` `MySQL`
+- **+40 clientes de web**: sites responsivos e landing pages entregues do layout à lógica. `HTML` `CSS` `JavaScript`
+
+<br/>
+
 ## O que eu faço
 
 | Área | Aplicação |
@@ -43,16 +50,8 @@ I'm 20 and have been programming since 2023. I build systems, automations and in
 
 <br/>
 
-## Projetos em destaque
-
-- **[Nome do projeto](link)**: uma linha explicando o que ele faz. `Lua`
-- **[Nome do projeto](link)**: uma linha explicando o que ele faz. `Python`
-- **[Nome do projeto](link)**: uma linha explicando o que ele faz. `Web`
-
-<br/>
-
 ## Contato
 
 Aberto a colaborações, projetos freelance e criação de sites.
 
-📧 [SEU_EMAIL_CORRETO](mailto:SEU_EMAIL_CORRETO) · 💻 [GitHub](https://github.com/SEU_USUARIO)
+📧 [pedrogg580264@gmail.com](mailto:pedrogg580264@gmail.com) · 💻 [GitHub](https://github.com/SEU_USUARIO)
